@@ -1,10 +1,9 @@
-#include "Ball.h"
-#include "Ball.h"
+#include "../include/Ball.h"
 
 Ball::Ball(float radius, sf::Vector2f startPosition) : radius(radius), position(startPosition)
 {
 	shape.setRadius(radius);
-	shape.setFillColor(sf::Color(100, 250, 50));
+	shape.setFillColor(sf::Color(194, 0, 255));
 	shape.setPosition(position);
 }
 

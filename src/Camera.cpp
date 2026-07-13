@@ -1,5 +1,4 @@
-#include "Camera.h"
-#include "Camera.h"
+#include "../include/Camera.h"
 
 Camera::Camera(float width, float height, sf::Vector2f startPosition) : position(startPosition)
 {
