@@ -22,7 +22,7 @@ FetchContent_MakeAvailable(SFML)
 # --- SFML FETCH AND CONFIGURATION END ---
 
 # Add source to this project's executable.
-add_executable (sfmlpractice "main.cpp" "sfmlpractice.h")
+add_executable (sfmlpractice "main.cpp" "sfmlpractice.h" "Ball.h" "Ball.cpp" "Camera.h" "Camera.cpp")
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET sfmlpractice PROPERTY CXX_STANDARD 20)
